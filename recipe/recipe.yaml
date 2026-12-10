@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyglm
-  version: "2.8.4"
+  version: "2.8.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyglm-${{ version }}.tar.gz
-  sha256: d0251a4b3e009f05737222d8774a9504c79b538833872a363b4ff3e9aebfa120
+  sha256: 5186ffba12b12d0366a0c8e87e03a4bbc67edc7f5d5eadaa8aeecac7df98e711
 
 build:
   number: 0
